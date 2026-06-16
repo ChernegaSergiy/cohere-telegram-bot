@@ -4,10 +4,10 @@ A Telegram bot that utilizes the [Cohere API](https://cohere.ai/) to deliver int
 
 ## Features
 
-- Intelligent responses powered by Cohere's AI.
-- User context management for personalized interactions.
-- Terms of service acceptance flow.
-- Multi-language support based on user preferences.
+- **Intelligent Response Engine**: Leverages Cohere's advanced AI to deliver insightful and relevant answers to user queries.
+- **Context-Aware Interactions**: Efficiently manages user context to ensure a seamless and personalized conversational experience.
+- **Terms Acceptance Workflow**: Implements a secure and structured flow for users to accept the Terms of Service before engagement.
+- **Multi-Language Support**: Provides dynamic language adaptation based on individual user preferences and settings.
 
 ## Getting Started
 
