@@ -33,7 +33,6 @@ A Telegram bot that utilizes the [Cohere API](https://cohere.ai/) to deliver int
    ```
 
 2. Install dependencies:
-
    For PHP 7.4 or higher:
    ```bash
    composer require telegram-bot/api
